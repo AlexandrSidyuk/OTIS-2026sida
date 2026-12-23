@@ -1,4 +1,4 @@
-cmake_minimum_required(VERSION 3.14)
+cmake_minimum_required(VERSION 3.5)
 project(task_02_ii03023 CXX)
 
 set(CMAKE_CXX_STANDARD 17)
